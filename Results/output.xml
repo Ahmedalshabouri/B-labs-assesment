@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-08-28T19:41:57.585836" rpa="false" schemaversion="5">
+<suite id="s1" name="B-labs" source="C:\development\Robot Scripts\B-labs script\Tests\B-labs.robot">
+<test id="s1-t1" name="Wait time" line="10">
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>0.2</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2025-08-28T19:41:58.201198" elapsed="0.000608"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2025-08-28T19:41:58.202354" elapsed="0.000342"/>
+</kw>
+<status status="PASS" start="2025-08-28T19:41:58.198987" elapsed="0.004036"/>
+</test>
+<test id="s1-t2" name="Open BTech website" line="14">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-28T19:41:58.204971" level="INFO">Opening browser 'chrome' to base url 'https://btech.com/en/'.</msg>
+<arg>https://btech.com/en/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-28T19:41:58.204519" elapsed="4.805455"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-28T19:42:03.011062" elapsed="0.932131"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>//*[@id="search"]</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-08-28T19:42:03.943784" elapsed="0.333786"/>
+</kw>
+<status status="PASS" start="2025-08-28T19:41:58.203944" elapsed="6.074455"/>
+</test>
+<test id="s1-t3" name="Add text to the search box" line="19">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id="search"]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-28T19:42:04.282038" elapsed="0.453143"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>//*[@id="search"]</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-28T19:42:04.736058" elapsed="0.528349"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-28T19:42:05.266267" level="INFO">Typing text 'iPhone 16' into text field '//*[@id="search"]'.</msg>
+<arg>//*[@id="search"]</arg>
+<arg>iPhone 16</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-28T19:42:05.265654" elapsed="1.021920"/>
+</kw>
+<status status="PASS" start="2025-08-28T19:42:04.281031" elapsed="2.007632"/>
+</test>
+<test id="s1-t4" name="Click on search icon" line="24">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-28T19:42:06.292220" level="INFO">Clicking button '//*[@id="search_mini_form"]/div[2]/button'.</msg>
+<arg>//*[@id="search_mini_form"]/div[2]/button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-28T19:42:06.291802" elapsed="4.702005"/>
+</kw>
+<status status="PASS" start="2025-08-28T19:42:06.290463" elapsed="4.704167"/>
+</test>
+<test id="s1-t5" name="Click on the second search element" line="28">
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>//*[@id="product_view_1"]/a</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-08-28T19:42:10.996708" elapsed="1.439114"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-28T19:42:12.437228" level="INFO">Clicking element '//*[@id="product_view_1"]/a'.</msg>
+<arg>//*[@id="product_view_1"]/a</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-28T19:42:12.436730" elapsed="4.680635"/>
+</kw>
+<status status="PASS" start="2025-08-28T19:42:10.995764" elapsed="6.122683"/>
+</test>
+<test id="s1-t6" name="Make sure the image is present and visible" line="32">
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>//*[@id="MagicZoomPlusImage-product-407882"]/figure/img</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-08-28T19:42:17.121892" elapsed="0.254578"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id="MagicZoomPlusImage-product-407882"]/figure/img</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-28T19:42:17.377530" elapsed="0.446176"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-08-28T19:42:18.270172" level="INFO">Element '//*[@id="MagicZoomPlusImage-product-407882"]/figure/img' is displayed.</msg>
+<arg>//*[@id="MagicZoomPlusImage-product-407882"]/figure/img</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-28T19:42:17.824967" elapsed="0.445490"/>
+</kw>
+<status status="PASS" start="2025-08-28T19:42:17.120451" elapsed="1.150976"/>
+</test>
+<test id="s1-t7" name="Click on Add to Cart" line="37">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-28T19:42:18.274047" level="INFO">Clicking element '//*[@id="product-addtocart-button"]'.</msg>
+<arg>//*[@id="product-addtocart-button"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-28T19:42:18.273635" elapsed="0.698626"/>
+</kw>
+<status status="PASS" start="2025-08-28T19:42:18.272964" elapsed="0.700628"/>
+</test>
+<test id="s1-t8" name="Click on Go to cart" line="40">
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>//*[@class="btn-common btn-regular medium super go-to-cart-btn"]</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-08-28T19:42:18.977220" elapsed="1.320095"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-28T19:42:20.299354" level="INFO">Clicking element '//*[@class="btn-common btn-regular medium super go-to-cart-btn"]'.</msg>
+<arg>//*[@class="btn-common btn-regular medium super go-to-cart-btn"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-28T19:42:20.298663" elapsed="2.791462"/>
+</kw>
+<status status="PASS" start="2025-08-28T19:42:18.976192" elapsed="4.115008"/>
+</test>
+<status status="PASS" start="2025-08-28T19:41:57.588600" elapsed="25.504103"/>
+</suite>
+<statistics>
+<total>
+<stat pass="8" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="B-labs" id="s1" pass="8" fail="0" skip="0">B-labs</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
